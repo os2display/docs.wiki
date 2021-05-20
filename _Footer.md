@@ -1,1 +1,1 @@
-WIKI for OS2 Display ver. 4
+WIKI for OS2 Display ver. 2
